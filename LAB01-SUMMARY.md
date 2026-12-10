@@ -19,12 +19,19 @@ How to fill this in
 
 **`git log --oneline` after step 1:**
 
-```text
-TODO
+```
+97677f6 (HEAD -> main, origin/main, origin/HEAD) chore: ignore env files
+beffc38 feat(events): add the open source sprint
+afc9340 fix(events): correct the hackathon title
+0fbb1f2 Complete setup in LAB01-SUMMARY.md
+9e9aa11 Initial commit
+ 
 ```
 
 **`git diff` and `git diff --staged` both showed something different. In your own words, what does each one compare?**
-TODO
+git diff: Compares out working directory (files currently saved on disk) against the staging area (index), showing edits you made that have not been staged with git add yet.
+
+git diff --staged: Compares the staging area (index) against HEAD (your most recent commit), showing the exact changes queued up for your next git commit.
 
 ## Step 2 · A commit hook the whole team shares
 
